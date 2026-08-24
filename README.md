@@ -479,3 +479,32 @@ Description: Creates a Docker image from an exported filesystem archive.
 Example:
 
 docker import container.tar my-image
+
+
+## Docker Network
+
+A **Docker Network** is a networking mechanism that allows Docker containers to communicate with each other and with external networks. It provides connectivity, service discovery, and network isolation between containers.
+
+### Why Docker Network is Used
+
+- Enables communication between containers.
+- Provides network isolation and security.
+- Allows containers to communicate using container/service names.
+- Connects containers with external networks.
+- Helps different services such as Frontend, Backend, and Database communicate with each other.
+
+### Example
+
+```text
+Frontend Container
+        |
+        | Docker Network
+        ↓
+Backend Container
+        |
+        | Docker Network
+        ↓
+MongoDB Container
+
+
+//
